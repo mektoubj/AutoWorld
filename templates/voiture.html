@@ -1,0 +1,29 @@
+{{template "entete" .}}
+<p><a class="retour" href="/catalogue">← Retour au catalogue</a></p>
+
+<section class="detail">
+  <span class="detail-visuel" aria-hidden="true">{{printf "%.1s" .V.Marque}}</span>
+  <h1>{{.V.Marque}} {{.V.Modele}}</h1>
+  <dl>
+    <dt>Marque</dt>
+    <dd><a href="/catalogue?marque={{.V.Marque}}">{{.V.Marque}}</a></dd>
+    <dt>Modèle</dt>
+    <dd>{{.V.Modele}}</dd>
+    <dt>Première année</dt>
+    <dd>{{.V.Annee}}</dd>
+    <dt>Dernière année</dt>
+    <dd>{{.V.AnneeFin}}</dd>
+    <dt>Type</dt>
+    <dd>{{.V.TypeTexte}}</dd>
+  </dl>
+
+  <form method="post" action="/favoris/toggle">
+    <input type="hidden" name="id" value="{{.V.ID}}">
+    {{if estFavori .V.ID}}
+    <button class="btn-favori actif" type="submit">★ Retirer des favoris</button>
+    {{else}}
+    <button class="btn-favori" type="submit">☆ Ajouter aux favoris</button>
+    {{end}}
+  </form>
+</section>
+{{template "pied" .}}

@@ -1,0 +1,23 @@
+{{template "entete" .}}
+<section class="hero">
+  <h1>Bienvenue sur AutoWorld</h1>
+  <p>Le catalogue des voitures du marché américain : {{.NbVoitures}} modèles de {{len .Marques}} marques, classés par marque, année et type de véhicule. Cherche, filtre et garde tes préférés.</p>
+  <form class="hero-recherche" method="get" action="/recherche">
+    <input type="search" name="q" placeholder="Ex : toyota 2022, tesla model…">
+    <button class="btn" type="submit">Rechercher</button>
+  </form>
+</section>
+
+<section>
+  <h2>Parcourir par marque</h2>
+  <div class="marques">
+    {{range .Marques}}<a class="marque" href="/catalogue?marque={{.}}">{{.}}</a>{{end}}
+  </div>
+</section>
+
+<section class="raccourcis">
+  <a class="raccourci" href="/catalogue"><strong>Catalogue</strong><span>Toute la collection avec filtres et pagination</span></a>
+  <a class="raccourci" href="/recherche"><strong>Recherche</strong><span>Trouve un modèle par marque, nom, année ou type</span></a>
+  <a class="raccourci" href="/favoris"><strong>Favoris</strong><span>Ta liste personnelle, sauvegardée sur le serveur</span></a>
+</section>
+{{template "pied" .}}

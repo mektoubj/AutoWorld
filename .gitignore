@@ -1,0 +1,8 @@
+*.bak
+*.zip
+*.exe
+*.tmp
+/autoworld
+
+# Fichier généré au lancement (le site se relance très bien sans)
+voitures.json

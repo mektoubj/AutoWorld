@@ -1,0 +1,1572 @@
+[
+ {
+  "id": "audi-a3",
+  "marque": "Audi",
+  "modele": "A3",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-a4",
+  "marque": "Audi",
+  "modele": "A4",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-a5",
+  "marque": "Audi",
+  "modele": "A5",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-a6",
+  "marque": "Audi",
+  "modele": "A6",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-a7",
+  "marque": "Audi",
+  "modele": "A7",
+  "annee": 2012,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-a8",
+  "marque": "Audi",
+  "modele": "A8",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-tt",
+  "marque": "Audi",
+  "modele": "TT",
+  "annee": 2010,
+  "annee_fin": 2023,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-r8",
+  "marque": "Audi",
+  "modele": "R8",
+  "annee": 2010,
+  "annee_fin": 2024,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "audi-q3",
+  "marque": "Audi",
+  "modele": "Q3",
+  "annee": 2015,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "audi-q5",
+  "marque": "Audi",
+  "modele": "Q5",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "audi-q7",
+  "marque": "Audi",
+  "modele": "Q7",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "audi-q8",
+  "marque": "Audi",
+  "modele": "Q8",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "audi-e-tron",
+  "marque": "Audi",
+  "modele": "e-tron",
+  "annee": 2019,
+  "annee_fin": 2024,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "audi-q4-e-tron",
+  "marque": "Audi",
+  "modele": "Q4 e-tron",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "bmw-2-series",
+  "marque": "BMW",
+  "modele": "2 Series",
+  "annee": 2014,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-3-series",
+  "marque": "BMW",
+  "modele": "3 Series",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-4-series",
+  "marque": "BMW",
+  "modele": "4 Series",
+  "annee": 2014,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-5-series",
+  "marque": "BMW",
+  "modele": "5 Series",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-7-series",
+  "marque": "BMW",
+  "modele": "7 Series",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-8-series",
+  "marque": "BMW",
+  "modele": "8 Series",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-m3",
+  "marque": "BMW",
+  "modele": "M3",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-m4",
+  "marque": "BMW",
+  "modele": "M4",
+  "annee": 2015,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-z4",
+  "marque": "BMW",
+  "modele": "Z4",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-i4",
+  "marque": "BMW",
+  "modele": "i4",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "bmw-x1",
+  "marque": "BMW",
+  "modele": "X1",
+  "annee": 2013,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "bmw-x3",
+  "marque": "BMW",
+  "modele": "X3",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "bmw-x5",
+  "marque": "BMW",
+  "modele": "X5",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "bmw-x6",
+  "marque": "BMW",
+  "modele": "X6",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "bmw-x7",
+  "marque": "BMW",
+  "modele": "X7",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "bmw-ix",
+  "marque": "BMW",
+  "modele": "iX",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-spark",
+  "marque": "Chevrolet",
+  "modele": "Spark",
+  "annee": 2013,
+  "annee_fin": 2022,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-cruze",
+  "marque": "Chevrolet",
+  "modele": "Cruze",
+  "annee": 2011,
+  "annee_fin": 2019,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-malibu",
+  "marque": "Chevrolet",
+  "modele": "Malibu",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-impala",
+  "marque": "Chevrolet",
+  "modele": "Impala",
+  "annee": 2010,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-camaro",
+  "marque": "Chevrolet",
+  "modele": "Camaro",
+  "annee": 2010,
+  "annee_fin": 2024,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-corvette",
+  "marque": "Chevrolet",
+  "modele": "Corvette",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-bolt",
+  "marque": "Chevrolet",
+  "modele": "Bolt",
+  "annee": 2017,
+  "annee_fin": 2023,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "chevrolet-trax",
+  "marque": "Chevrolet",
+  "modele": "Trax",
+  "annee": 2015,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-equinox",
+  "marque": "Chevrolet",
+  "modele": "Equinox",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-blazer",
+  "marque": "Chevrolet",
+  "modele": "Blazer",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-traverse",
+  "marque": "Chevrolet",
+  "modele": "Traverse",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-tahoe",
+  "marque": "Chevrolet",
+  "modele": "Tahoe",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-suburban",
+  "marque": "Chevrolet",
+  "modele": "Suburban",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "chevrolet-colorado",
+  "marque": "Chevrolet",
+  "modele": "Colorado",
+  "annee": 2012,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "chevrolet-silverado",
+  "marque": "Chevrolet",
+  "modele": "Silverado",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "ford-fiesta",
+  "marque": "Ford",
+  "modele": "Fiesta",
+  "annee": 2011,
+  "annee_fin": 2019,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "ford-focus",
+  "marque": "Ford",
+  "modele": "Focus",
+  "annee": 2010,
+  "annee_fin": 2018,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "ford-fusion",
+  "marque": "Ford",
+  "modele": "Fusion",
+  "annee": 2010,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "ford-taurus",
+  "marque": "Ford",
+  "modele": "Taurus",
+  "annee": 2010,
+  "annee_fin": 2019,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "ford-mustang",
+  "marque": "Ford",
+  "modele": "Mustang",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "ford-escape",
+  "marque": "Ford",
+  "modele": "Escape",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "ford-edge",
+  "marque": "Ford",
+  "modele": "Edge",
+  "annee": 2010,
+  "annee_fin": 2024,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "ford-explorer",
+  "marque": "Ford",
+  "modele": "Explorer",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "ford-expedition",
+  "marque": "Ford",
+  "modele": "Expedition",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "ford-bronco",
+  "marque": "Ford",
+  "modele": "Bronco",
+  "annee": 2021,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "ford-mustang-mach-e",
+  "marque": "Ford",
+  "modele": "Mustang Mach-E",
+  "annee": 2021,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "ford-ranger",
+  "marque": "Ford",
+  "modele": "Ranger",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "ford-maverick",
+  "marque": "Ford",
+  "modele": "Maverick",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "ford-f-150",
+  "marque": "Ford",
+  "modele": "F-150",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "honda-fit",
+  "marque": "Honda",
+  "modele": "Fit",
+  "annee": 2010,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "honda-insight",
+  "marque": "Honda",
+  "modele": "Insight",
+  "annee": 2010,
+  "annee_fin": 2022,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "honda-civic",
+  "marque": "Honda",
+  "modele": "Civic",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "honda-accord",
+  "marque": "Honda",
+  "modele": "Accord",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "honda-hr-v",
+  "marque": "Honda",
+  "modele": "HR-V",
+  "annee": 2016,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "honda-cr-v",
+  "marque": "Honda",
+  "modele": "CR-V",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "honda-passport",
+  "marque": "Honda",
+  "modele": "Passport",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "honda-pilot",
+  "marque": "Honda",
+  "modele": "Pilot",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "honda-odyssey",
+  "marque": "Honda",
+  "modele": "Odyssey",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "honda-ridgeline",
+  "marque": "Honda",
+  "modele": "Ridgeline",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "hyundai-accent",
+  "marque": "Hyundai",
+  "modele": "Accent",
+  "annee": 2010,
+  "annee_fin": 2022,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "hyundai-elantra",
+  "marque": "Hyundai",
+  "modele": "Elantra",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "hyundai-sonata",
+  "marque": "Hyundai",
+  "modele": "Sonata",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "hyundai-veloster",
+  "marque": "Hyundai",
+  "modele": "Veloster",
+  "annee": 2012,
+  "annee_fin": 2021,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "hyundai-ioniq",
+  "marque": "Hyundai",
+  "modele": "Ioniq",
+  "annee": 2017,
+  "annee_fin": 2022,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "hyundai-kona",
+  "marque": "Hyundai",
+  "modele": "Kona",
+  "annee": 2018,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "hyundai-tucson",
+  "marque": "Hyundai",
+  "modele": "Tucson",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "hyundai-santa-fe",
+  "marque": "Hyundai",
+  "modele": "Santa Fe",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "hyundai-palisade",
+  "marque": "Hyundai",
+  "modele": "Palisade",
+  "annee": 2020,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "hyundai-ioniq-5",
+  "marque": "Hyundai",
+  "modele": "Ioniq 5",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "hyundai-santa-cruz",
+  "marque": "Hyundai",
+  "modele": "Santa Cruz",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "kia-rio",
+  "marque": "Kia",
+  "modele": "Rio",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "kia-forte",
+  "marque": "Kia",
+  "modele": "Forte",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "kia-optima",
+  "marque": "Kia",
+  "modele": "Optima",
+  "annee": 2010,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "kia-k5",
+  "marque": "Kia",
+  "modele": "K5",
+  "annee": 2021,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "kia-stinger",
+  "marque": "Kia",
+  "modele": "Stinger",
+  "annee": 2018,
+  "annee_fin": 2023,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "kia-soul",
+  "marque": "Kia",
+  "modele": "Soul",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-sportage",
+  "marque": "Kia",
+  "modele": "Sportage",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-sorento",
+  "marque": "Kia",
+  "modele": "Sorento",
+  "annee": 2011,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-niro",
+  "marque": "Kia",
+  "modele": "Niro",
+  "annee": 2017,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-telluride",
+  "marque": "Kia",
+  "modele": "Telluride",
+  "annee": 2020,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-ev6",
+  "marque": "Kia",
+  "modele": "EV6",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-sedona",
+  "marque": "Kia",
+  "modele": "Sedona",
+  "annee": 2010,
+  "annee_fin": 2021,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "kia-carnival",
+  "marque": "Kia",
+  "modele": "Carnival",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "mercedes-benz-a-class",
+  "marque": "Mercedes-Benz",
+  "modele": "A-Class",
+  "annee": 2019,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-cla",
+  "marque": "Mercedes-Benz",
+  "modele": "CLA",
+  "annee": 2014,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-c-class",
+  "marque": "Mercedes-Benz",
+  "modele": "C-Class",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-e-class",
+  "marque": "Mercedes-Benz",
+  "modele": "E-Class",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-s-class",
+  "marque": "Mercedes-Benz",
+  "modele": "S-Class",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-sl",
+  "marque": "Mercedes-Benz",
+  "modele": "SL",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-amg-gt",
+  "marque": "Mercedes-Benz",
+  "modele": "AMG GT",
+  "annee": 2016,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-eqs",
+  "marque": "Mercedes-Benz",
+  "modele": "EQS",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "mercedes-benz-gla",
+  "marque": "Mercedes-Benz",
+  "modele": "GLA",
+  "annee": 2015,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "mercedes-benz-glc",
+  "marque": "Mercedes-Benz",
+  "modele": "GLC",
+  "annee": 2016,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "mercedes-benz-gle",
+  "marque": "Mercedes-Benz",
+  "modele": "GLE",
+  "annee": 2016,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "mercedes-benz-gls",
+  "marque": "Mercedes-Benz",
+  "modele": "GLS",
+  "annee": 2017,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "mercedes-benz-g-class",
+  "marque": "Mercedes-Benz",
+  "modele": "G-Class",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-versa",
+  "marque": "Nissan",
+  "modele": "Versa",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-sentra",
+  "marque": "Nissan",
+  "modele": "Sentra",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-altima",
+  "marque": "Nissan",
+  "modele": "Altima",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-maxima",
+  "marque": "Nissan",
+  "modele": "Maxima",
+  "annee": 2010,
+  "annee_fin": 2023,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-leaf",
+  "marque": "Nissan",
+  "modele": "Leaf",
+  "annee": 2011,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-370z",
+  "marque": "Nissan",
+  "modele": "370Z",
+  "annee": 2010,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-gt-r",
+  "marque": "Nissan",
+  "modele": "GT-R",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "nissan-kicks",
+  "marque": "Nissan",
+  "modele": "Kicks",
+  "annee": 2018,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-rogue",
+  "marque": "Nissan",
+  "modele": "Rogue",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-murano",
+  "marque": "Nissan",
+  "modele": "Murano",
+  "annee": 2010,
+  "annee_fin": 2024,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-pathfinder",
+  "marque": "Nissan",
+  "modele": "Pathfinder",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-armada",
+  "marque": "Nissan",
+  "modele": "Armada",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-ariya",
+  "marque": "Nissan",
+  "modele": "Ariya",
+  "annee": 2023,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "nissan-frontier",
+  "marque": "Nissan",
+  "modele": "Frontier",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "nissan-titan",
+  "marque": "Nissan",
+  "modele": "Titan",
+  "annee": 2010,
+  "annee_fin": 2024,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "tesla-roadster",
+  "marque": "Tesla",
+  "modele": "Roadster",
+  "annee": 2010,
+  "annee_fin": 2012,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "tesla-model-s",
+  "marque": "Tesla",
+  "modele": "Model S",
+  "annee": 2012,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "tesla-model-3",
+  "marque": "Tesla",
+  "modele": "Model 3",
+  "annee": 2017,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "tesla-model-x",
+  "marque": "Tesla",
+  "modele": "Model X",
+  "annee": 2016,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "tesla-model-y",
+  "marque": "Tesla",
+  "modele": "Model Y",
+  "annee": 2020,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "tesla-cybertruck",
+  "marque": "Tesla",
+  "modele": "Cybertruck",
+  "annee": 2024,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "toyota-yaris",
+  "marque": "Toyota",
+  "modele": "Yaris",
+  "annee": 2010,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-corolla",
+  "marque": "Toyota",
+  "modele": "Corolla",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-camry",
+  "marque": "Toyota",
+  "modele": "Camry",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-avalon",
+  "marque": "Toyota",
+  "modele": "Avalon",
+  "annee": 2010,
+  "annee_fin": 2022,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-prius",
+  "marque": "Toyota",
+  "modele": "Prius",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-mirai",
+  "marque": "Toyota",
+  "modele": "Mirai",
+  "annee": 2016,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-86",
+  "marque": "Toyota",
+  "modele": "86",
+  "annee": 2017,
+  "annee_fin": 2020,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-gr86",
+  "marque": "Toyota",
+  "modele": "GR86",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-supra",
+  "marque": "Toyota",
+  "modele": "Supra",
+  "annee": 2020,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "toyota-c-hr",
+  "marque": "Toyota",
+  "modele": "C-HR",
+  "annee": 2018,
+  "annee_fin": 2022,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-rav4",
+  "marque": "Toyota",
+  "modele": "RAV4",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-venza",
+  "marque": "Toyota",
+  "modele": "Venza",
+  "annee": 2021,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-highlander",
+  "marque": "Toyota",
+  "modele": "Highlander",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-4runner",
+  "marque": "Toyota",
+  "modele": "4Runner",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-sequoia",
+  "marque": "Toyota",
+  "modele": "Sequoia",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-land-cruiser",
+  "marque": "Toyota",
+  "modele": "Land Cruiser",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-sienna",
+  "marque": "Toyota",
+  "modele": "Sienna",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "toyota-tacoma",
+  "marque": "Toyota",
+  "modele": "Tacoma",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "toyota-tundra",
+  "marque": "Toyota",
+  "modele": "Tundra",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Pick-up / utilitaire"
+  ]
+ },
+ {
+  "id": "volkswagen-golf",
+  "marque": "Volkswagen",
+  "modele": "Golf",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "volkswagen-jetta",
+  "marque": "Volkswagen",
+  "modele": "Jetta",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "volkswagen-passat",
+  "marque": "Volkswagen",
+  "modele": "Passat",
+  "annee": 2012,
+  "annee_fin": 2022,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "volkswagen-beetle",
+  "marque": "Volkswagen",
+  "modele": "Beetle",
+  "annee": 2012,
+  "annee_fin": 2019,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "volkswagen-arteon",
+  "marque": "Volkswagen",
+  "modele": "Arteon",
+  "annee": 2019,
+  "annee_fin": 2023,
+  "types": [
+   "Voiture"
+  ]
+ },
+ {
+  "id": "volkswagen-tiguan",
+  "marque": "Volkswagen",
+  "modele": "Tiguan",
+  "annee": 2010,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "volkswagen-touareg",
+  "marque": "Volkswagen",
+  "modele": "Touareg",
+  "annee": 2010,
+  "annee_fin": 2017,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "volkswagen-atlas",
+  "marque": "Volkswagen",
+  "modele": "Atlas",
+  "annee": 2018,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "volkswagen-atlas-cross-sport",
+  "marque": "Volkswagen",
+  "modele": "Atlas Cross Sport",
+  "annee": 2020,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "volkswagen-taos",
+  "marque": "Volkswagen",
+  "modele": "Taos",
+  "annee": 2022,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ },
+ {
+  "id": "volkswagen-id-4",
+  "marque": "Volkswagen",
+  "modele": "ID.4",
+  "annee": 2021,
+  "annee_fin": 2025,
+  "types": [
+   "SUV / monospace"
+  ]
+ }
+]

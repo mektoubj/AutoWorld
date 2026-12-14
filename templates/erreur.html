@@ -1,0 +1,7 @@
+{{template "entete" .}}
+<section class="texte">
+  <h1>Erreur {{.Code}}</h1>
+  <p>{{.Message}}</p>
+  <p><a class="btn" href="/">Retour à l'accueil</a> <a class="reinit" href="/catalogue">Voir le catalogue</a></p>
+</section>
+{{template "pied" .}}

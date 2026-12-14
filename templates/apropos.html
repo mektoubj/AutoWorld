@@ -1,0 +1,38 @@
+{{template "entete" .}}
+<h1>À propos</h1>
+
+<section class="texte">
+  <h2>Le projet</h2>
+  <p>AutoWorld est un catalogue de voitures réalisé dans le cadre du projet <strong>DataDex : fetch &amp; show</strong>. Il récupère des données depuis une API publique et les affiche sur un site web servi par un programme <strong>Go</strong>, avec des pages en <strong>HTML</strong>, un style en <strong>CSS</strong> et un fichier <strong>JSON</strong> pour les favoris.</p>
+
+  <h2>L'API utilisée</h2>
+  <p>Les données viennent de <strong>vPIC</strong>, l'API publique de la NHTSA (agence américaine de sécurité routière), sans clé d'accès. Chaque modèle (par exemple BMW M4) n'apparaît qu'une seule fois, avec sa marque, sa <strong>première année-modèle</strong> trouvée, sa dernière année et son type de véhicule (voiture, SUV / monospace, pick-up / utilitaire). Ces données concernent surtout les véhicules vendus aux États-Unis.</p>
+
+  <h2>Fonctionnalités</h2>
+  <ul>
+    <li><strong>Recherche</strong> (page Recherche) : sur la marque, le modèle, l'année et le type, codée à la main.</li>
+    <li><strong>Filtres cumulables</strong> (page Catalogue) : marque, type de véhicule et première année (minimum / maximum).</li>
+    <li><strong>Pagination</strong> : 10, 20, 30 ou 50 résultats par page, au choix de l'utilisateur.</li>
+    <li><strong>Favoris</strong> : ajout et suppression, liste commune enregistrée dans un seul fichier <code>favoris.json</code>.</li>
+  </ul>
+  <p>La recherche, les filtres et la pagination n'utilisent aucune fonction de l'API : le programme parcourt lui-même la collection récupérée.</p>
+
+  <h2>Organisation du code</h2>
+  <p><code>api.go</code> récupère les données, <code>voitures.go</code> les stocke et sert les pages catalogue et détail, <code>recherche.go</code>, <code>filtres.go</code> et <code>pagination.go</code> contiennent les trois fonctionnalités, <code>favoris.go</code> gère le fichier JSON, et <code>main.go</code> relie le tout.</p>
+
+  <h2>Retour d'expérience (FAQ)</h2>
+
+  <h3>Quelle a été votre principale difficulté et comment l'avez-vous surmontée ?</h3>
+  <p>Notre plus grosse difficulté a été l'API. vPIC ne donne pas la liste de toutes les voitures d'un coup : il faut demander marque par marque et année par année, donc le chargement était long. En plus, pendant qu'on travaillait dessus, l'API est tombée en maintenance et notre site restait vide. On a réglé ça en gardant les voitures dans un fichier après le premier chargement, et en ajoutant une petite liste de secours pour que le site marche même quand l'API est en panne.</p>
+
+  <h3>De quelle fonctionnalité êtes-vous le plus fier et comment l'avez-vous implémentée ?</h3>
+  <p>On est surtout fiers que le site ne plante pas quand l'API ne répond plus : il utilise ses données de secours et prévient le visiteur avec un bandeau. On a aussi de vraies pages d'erreur (comme la 404) au lieu d'une page blanche, et on a testé tout ça avec de faux serveurs pour être sûrs que ça marche.</p>
+
+  <h3>Qu'avez-vous appris sur les API et sur Go, et quelles ressources vous ont le plus aidé ?</h3>
+  <p>On a appris qu'une API peut tomber ou limiter les requêtes, donc qu'il ne faut jamais compter dessus à 100 %. Côté Go, on a appris à lire du JSON, à faire plusieurs requêtes en même temps et à construire des pages avec les templates HTML. Ce qui nous a le plus aidés, c'est la documentation officielle de Go et de l'API vPIC. On a aussi utilisé l'IA Claude : elle nous a aidés à écrire une partie du code et des tests, et à comprendre nos erreurs. On a ensuite relu le code pour comprendre comment il fonctionne.</p>
+
+  <h3>Que feriez-vous différemment si c'était à refaire ?</h3>
+  <p>On choisirait et on ferait valider l'API plus tôt, en la testant bien dès le départ : vPIC contient surtout des voitures américaines et n'a ni prix ni photos. On aimerait aussi ajouter des photos et plus d'infos sur chaque voiture, et écrire les tests dès le début du projet.</p>
+  <p>Seules 12 marques et les années-modèles 2010 à 2025 sont chargées pour garder un démarrage raisonnable : la « première année » d'un modèle est donc la première trouvée dans cette période (un modèle plus ancien que 2010 affichera 2010). Si l'API vPIC est en panne, le site utilise une liste de secours de modèles courants (écrite à la main), puis recharge l'API au démarrage suivant. Une fois chargées, les données sont mémorisées dans <code>voitures.json</code>.</p>
+</section>
+{{template "pied" .}}
